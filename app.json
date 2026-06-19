@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Domotic Core",
+    "slug": "domotic-core",
+    "scheme": "domoticcore",
+    "userInterfaceStyle": "automatic",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.domoticcore.app",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a8633c7a-6597-433e-be73-8dadb8311136"
+      }
+    }
+  }
+}
